@@ -17,9 +17,9 @@ interface Coupon {
   createdAt: string;
 }
 
-const emptyCoupon = {
+const emptyCoupon: { code: string; type: "PERCENTAGE" | "FIXED"; value: number; minOrder: number; maxUses: string; expiresAt: string } = {
   code: "",
-  type: "PERCENTAGE" as const,
+  type: "PERCENTAGE",
   value: 0,
   minOrder: 0,
   maxUses: "",
